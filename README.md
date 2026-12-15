@@ -1,4 +1,4 @@
-# English 7 – Mid-term Revision (Streamlit + Supabase)
+# English 6 – Mid-term Revision (Streamlit + Supabase)
 
 Ứng dụng ôn tập trực tuyến dựa trên `REVISION giữa hk1.docx`.
 
